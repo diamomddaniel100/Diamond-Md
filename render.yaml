@@ -1,0 +1,6 @@
+services:
+    - type: web
+    name: diamond-md
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
